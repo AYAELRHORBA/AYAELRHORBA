@@ -4,7 +4,7 @@
     "name": "ReviewFlow",
     "field": "Streaming sentiment intelligence",
     "summary": "Collaborative streaming analytics platform for simulated Amazon reviews: ingestion, distributed NLP inference, storage and orchestration.",
-    "stack": "Kafka · PySpark · MongoDB · Airflow · MLflow · Docker",
+    "stack": "Apache Kafka · PySpark · MongoDB · Apache Airflow · MLflow · Docker",
     "fork": "Ibnibrahym-meriem/Amazon-Reviews-Sentiment-Analysis-BigData",
     "nodes": [
       "KAFKA",
@@ -20,10 +20,6 @@
     ],
     "asset": "reviewflow",
     "logos": [
-      [
-        "Python",
-        "python"
-      ],
       [
         "Apache Kafka",
         "apachekafka"
@@ -55,7 +51,7 @@
     "name": "YARAGen",
     "field": "Retrieval-augmented intelligence",
     "summary": "Applied AI research comparing dense, sparse, hybrid and query-adaptive retrieval for defensive rule authoring and structural assessment.",
-    "stack": "FAISS · BM25 · Sentence Transformers · LLMs · Flask",
+    "stack": "Python · Hugging Face · Flask · Next.js",
     "fork": "ElMansouriAya/yara-rag-generator",
     "nodes": [
       "QUERY",
@@ -76,14 +72,6 @@
         "python"
       ],
       [
-        "FAISS",
-        ""
-      ],
-      [
-        "BM25",
-        ""
-      ],
-      [
         "Hugging Face",
         "huggingface"
       ],
@@ -94,10 +82,6 @@
       [
         "Next.js",
         "nextdotjs"
-      ],
-      [
-        "React",
-        "react"
       ]
     ]
   },
@@ -106,7 +90,7 @@
     "name": "DataFlow",
     "field": "No-code machine learning",
     "summary": "Full-stack data science workspace for dataset ingestion, preprocessing, exploratory visualization, model comparison and reporting.",
-    "stack": "FastAPI · React · pandas · scikit-learn · Parquet",
+    "stack": "FastAPI · React · pandas · scikit-learn",
     "fork": "ElMansouriAya/No-Code-ML-Platform",
     "nodes": [
       "DATASET",
@@ -123,10 +107,6 @@
     "asset": "automl",
     "logos": [
       [
-        "Python",
-        "python"
-      ],
-      [
         "FastAPI",
         "fastapi"
       ],
@@ -141,14 +121,6 @@
       [
         "scikit-learn",
         "scikitlearn"
-      ],
-      [
-        "Parquet",
-        "apacheparquet"
-      ],
-      [
-        "SQLite",
-        "sqlite"
       ]
     ]
   },
@@ -157,12 +129,8 @@
     "name": "Idriss I Dam",
     "field": "Reservoir forecasting",
     "summary": "Collaborative forecasting research with classical ML, recurrent networks and Streamlit.",
-    "stack": "Python · LSTM · GRU · Streamlit",
+    "stack": "scikit-learn · TensorFlow · Streamlit",
     "logos": [
-      [
-        "Python",
-        "python"
-      ],
       [
         "scikit-learn",
         "scikitlearn"
@@ -170,10 +138,6 @@
       [
         "TensorFlow",
         "tensorflow"
-      ],
-      [
-        "XGBoost",
-        ""
       ],
       [
         "Streamlit",
@@ -186,7 +150,7 @@
     "name": "CLV Risk Intelligence",
     "field": "Predictive risk analytics",
     "summary": "Random Forest regression, residual bootstrap and prediction intervals in an interactive Dash dashboard.",
-    "stack": "scikit-learn · Dash · Plotly",
+    "stack": "Python · scikit-learn · Plotly",
     "logos": [
       [
         "Python",
@@ -197,16 +161,8 @@
         "scikitlearn"
       ],
       [
-        "Dash",
-        "plotly"
-      ],
-      [
         "Plotly",
         "plotly"
-      ],
-      [
-        "NumPy",
-        "numpy"
       ]
     ]
   },
@@ -215,12 +171,8 @@
     "name": "IDS-IoT",
     "field": "Industrial IoT monitoring",
     "summary": "Simulated industrial IoT monitoring and defensive anomaly classification with machine learning.",
-    "stack": "SVM · MQTT · Node-RED · Flask",
+    "stack": "scikit-learn · MQTT · Node-RED · Flask",
     "logos": [
-      [
-        "Python",
-        "python"
-      ],
       [
         "scikit-learn",
         "scikitlearn"
@@ -236,10 +188,6 @@
       [
         "Flask",
         "flask"
-      ],
-      [
-        "SQLite",
-        "sqlite"
       ]
     ]
   }

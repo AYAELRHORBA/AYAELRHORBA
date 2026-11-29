@@ -41,9 +41,9 @@ I approach engineering as a complete lifecycle — from ingestion and data quali
 
 Collaborative streaming analytics platform for simulated Amazon reviews: ingestion, distributed NLP inference, storage and orchestration.
 
-<img src="assets/stack/python.svg" alt="Python" width="94" height="54"> <img src="assets/stack/apache-kafka.svg" alt="Apache Kafka" width="94" height="54"> <img src="assets/stack/pyspark.svg" alt="PySpark" width="94" height="54"> <img src="assets/stack/mongodb.svg" alt="MongoDB" width="94" height="54"> <img src="assets/stack/apache-airflow.svg" alt="Apache Airflow" width="94" height="54"> <img src="assets/stack/mlflow.svg" alt="MLflow" width="94" height="54"> <img src="assets/stack/docker.svg" alt="Docker" width="94" height="54">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/apache-kafka-dark.svg"><img src="assets/stack/apache-kafka.svg" alt="Apache Kafka" title="Apache Kafka" width="38" height="38"></picture>&nbsp; <img src="assets/stack/pyspark.svg" alt="PySpark" title="PySpark" width="38" height="38">&nbsp; <img src="assets/stack/mongodb.svg" alt="MongoDB" title="MongoDB" width="38" height="38">&nbsp; <img src="assets/stack/apache-airflow.svg" alt="Apache Airflow" title="Apache Airflow" width="38" height="38">&nbsp; <img src="assets/stack/mlflow.svg" alt="MLflow" title="MLflow" width="38" height="38">&nbsp; <img src="assets/stack/docker.svg" alt="Docker" title="Docker" width="38" height="38">
 
-**Stack:** Kafka · PySpark · MongoDB · Airflow · MLflow · Docker
+**Stack:** Apache Kafka · PySpark · MongoDB · Apache Airflow · MLflow · Docker
 
 *Forked repository · [Upstream](https://github.com/Ibnibrahym-meriem/Amazon-Reviews-Sentiment-Analysis-BigData)*
 
@@ -58,9 +58,9 @@ Collaborative streaming analytics platform for simulated Amazon reviews: ingesti
 
 Applied AI research comparing dense, sparse, hybrid and query-adaptive retrieval for defensive rule authoring and structural assessment.
 
-<img src="assets/stack/python.svg" alt="Python" width="94" height="54"> <img src="assets/stack/faiss.svg" alt="FAISS" width="94" height="54"> <img src="assets/stack/bm25.svg" alt="BM25" width="94" height="54"> <img src="assets/stack/hugging-face.svg" alt="Hugging Face" width="94" height="54"> <img src="assets/stack/flask.svg" alt="Flask" width="94" height="54"> <img src="assets/stack/next-js.svg" alt="Next.js" width="94" height="54"> <img src="assets/stack/react.svg" alt="React" width="94" height="54">
+<img src="assets/stack/python.svg" alt="Python" title="Python" width="38" height="38">&nbsp; <img src="assets/stack/hugging-face.svg" alt="Hugging Face" title="Hugging Face" width="38" height="38">&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/flask-dark.svg"><img src="assets/stack/flask.svg" alt="Flask" title="Flask" width="38" height="38"></picture>&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/next-js-dark.svg"><img src="assets/stack/next-js.svg" alt="Next.js" title="Next.js" width="38" height="38"></picture>
 
-**Stack:** FAISS · BM25 · Sentence Transformers · LLMs · Flask
+**Stack:** Python · Hugging Face · Flask · Next.js
 
 *Forked repository · [Upstream](https://github.com/ElMansouriAya/yara-rag-generator)*
 
@@ -75,9 +75,9 @@ Applied AI research comparing dense, sparse, hybrid and query-adaptive retrieval
 
 Full-stack data science workspace for dataset ingestion, preprocessing, exploratory visualization, model comparison and reporting.
 
-<img src="assets/stack/python.svg" alt="Python" width="94" height="54"> <img src="assets/stack/fastapi.svg" alt="FastAPI" width="94" height="54"> <img src="assets/stack/react.svg" alt="React" width="94" height="54"> <img src="assets/stack/pandas.svg" alt="pandas" width="94" height="54"> <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" width="94" height="54"> <img src="assets/stack/parquet.svg" alt="Parquet" width="94" height="54"> <img src="assets/stack/sqlite.svg" alt="SQLite" width="94" height="54">
+<img src="assets/stack/fastapi.svg" alt="FastAPI" title="FastAPI" width="38" height="38">&nbsp; <img src="assets/stack/react.svg" alt="React" title="React" width="38" height="38">&nbsp; <img src="assets/stack/pandas.svg" alt="pandas" title="pandas" width="38" height="38">&nbsp; <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" title="scikit-learn" width="38" height="38">
 
-**Stack:** FastAPI · React · pandas · scikit-learn · Parquet
+**Stack:** FastAPI · React · pandas · scikit-learn
 
 *Forked repository · [Upstream](https://github.com/ElMansouriAya/No-Code-ML-Platform)*
 
@@ -87,25 +87,25 @@ Full-stack data science workspace for dataset ingestion, preprocessing, explorat
 
 Collaborative forecasting research with classical ML, recurrent networks and Streamlit.
 
-<img src="assets/stack/python.svg" alt="Python" width="94" height="54"> <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" width="94" height="54"> <img src="assets/stack/tensorflow.svg" alt="TensorFlow" width="94" height="54"> <img src="assets/stack/xgboost.svg" alt="XGBoost" width="94" height="54"> <img src="assets/stack/streamlit.svg" alt="Streamlit" width="94" height="54">
+<img src="assets/stack/scikit-learn.svg" alt="scikit-learn" title="scikit-learn" width="38" height="38">&nbsp; <img src="assets/stack/tensorflow.svg" alt="TensorFlow" title="TensorFlow" width="38" height="38">&nbsp; <img src="assets/stack/streamlit.svg" alt="Streamlit" title="Streamlit" width="38" height="38">
 
-**Stack:** Python · LSTM · GRU · Streamlit
+**Stack:** scikit-learn · TensorFlow · Streamlit
 
 #### [CLV Risk Intelligence](https://github.com/AYAELRHORBA/CLV-Risk-Intelligence)
 
 Random Forest regression, residual bootstrap and prediction intervals in an interactive Dash dashboard.
 
-<img src="assets/stack/python.svg" alt="Python" width="94" height="54"> <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" width="94" height="54"> <img src="assets/stack/dash.svg" alt="Dash" width="94" height="54"> <img src="assets/stack/plotly.svg" alt="Plotly" width="94" height="54"> <img src="assets/stack/numpy.svg" alt="NumPy" width="94" height="54">
+<img src="assets/stack/python.svg" alt="Python" title="Python" width="38" height="38">&nbsp; <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" title="scikit-learn" width="38" height="38">&nbsp; <img src="assets/stack/plotly.svg" alt="Plotly" title="Plotly" width="38" height="38">
 
-**Stack:** scikit-learn · Dash · Plotly
+**Stack:** Python · scikit-learn · Plotly
 
 #### [IDS-IoT](https://github.com/AYAELRHORBA/IDS-IoT)
 
 Simulated industrial IoT monitoring and defensive anomaly classification with machine learning.
 
-<img src="assets/stack/python.svg" alt="Python" width="94" height="54"> <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" width="94" height="54"> <img src="assets/stack/mqtt.svg" alt="MQTT" width="94" height="54"> <img src="assets/stack/node-red.svg" alt="Node-RED" width="94" height="54"> <img src="assets/stack/flask.svg" alt="Flask" width="94" height="54"> <img src="assets/stack/sqlite.svg" alt="SQLite" width="94" height="54">
+<img src="assets/stack/scikit-learn.svg" alt="scikit-learn" title="scikit-learn" width="38" height="38">&nbsp; <img src="assets/stack/mqtt.svg" alt="MQTT" title="MQTT" width="38" height="38">&nbsp; <img src="assets/stack/node-red.svg" alt="Node-RED" title="Node-RED" width="38" height="38">&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/flask-dark.svg"><img src="assets/stack/flask.svg" alt="Flask" title="Flask" width="38" height="38"></picture>
 
-**Stack:** SVM · MQTT · Node-RED · Flask
+**Stack:** scikit-learn · MQTT · Node-RED · Flask
 
 ## Engineering toolkit
 
@@ -127,11 +127,11 @@ Simulated industrial IoT monitoring and defensive anomaly classification with ma
 
 **Agentic AI Workflow Orchestration** — exploring LangGraph, MCP, RAG, human approval and auditability.
 
-<img src="assets/stack/python.svg" alt="Python" width="94" height="54"> <img src="assets/stack/langgraph.svg" alt="LangGraph" width="94" height="54"> <img src="assets/stack/mcp.svg" alt="MCP" width="94" height="54"> <img src="assets/stack/fastapi.svg" alt="FastAPI" width="94" height="54"> <img src="assets/stack/postgresql.svg" alt="PostgreSQL" width="94" height="54"> <img src="assets/stack/docker.svg" alt="Docker" width="94" height="54">
+<img src="assets/stack/langgraph.svg" alt="LangGraph" title="LangGraph" width="38" height="38">&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/mcp-dark.svg"><img src="assets/stack/mcp.svg" alt="MCP" title="MCP" width="38" height="38"></picture>&nbsp; <img src="assets/stack/fastapi.svg" alt="FastAPI" title="FastAPI" width="38" height="38">&nbsp; <img src="assets/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="38" height="38">
 
 **Cloud Lakehouse & Data Quality** — exploring AWS S3, PySpark, Airflow and quality gates across Bronze, Silver and Gold layers.
 
-<img src="assets/stack/aws-s3.svg" alt="AWS S3" width="94" height="54"> <img src="assets/stack/pyspark.svg" alt="PySpark" width="94" height="54"> <img src="assets/stack/airflow.svg" alt="Airflow" width="94" height="54"> <img src="assets/stack/great-expectations.svg" alt="Great Expectations" width="94" height="54"> <img src="assets/stack/docker.svg" alt="Docker" width="94" height="54">
+<img src="assets/stack/aws-s3.svg" alt="AWS S3" title="AWS S3" width="38" height="38">&nbsp; <img src="assets/stack/pyspark.svg" alt="PySpark" title="PySpark" width="38" height="38">&nbsp; <img src="assets/stack/airflow.svg" alt="Airflow" title="Airflow" width="38" height="38">&nbsp; <img src="assets/stack/docker.svg" alt="Docker" title="Docker" width="38" height="38">
 
 Both are in development; the diagrams represent target designs, not deployed systems.
 
