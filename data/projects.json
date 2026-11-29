@@ -18,7 +18,37 @@
       "Persist",
       "Observe"
     ],
-    "asset": "reviewflow"
+    "asset": "reviewflow",
+    "logos": [
+      [
+        "Python",
+        "python"
+      ],
+      [
+        "Apache Kafka",
+        "apachekafka"
+      ],
+      [
+        "PySpark",
+        "apachespark"
+      ],
+      [
+        "MongoDB",
+        "mongodb"
+      ],
+      [
+        "Apache Airflow",
+        "apacheairflow"
+      ],
+      [
+        "MLflow",
+        "mlflow"
+      ],
+      [
+        "Docker",
+        "docker"
+      ]
+    ]
   },
   {
     "slug": "YARAGen-Agent",
@@ -39,7 +69,37 @@
       "Inference",
       "Review"
     ],
-    "asset": "retrieval"
+    "asset": "retrieval",
+    "logos": [
+      [
+        "Python",
+        "python"
+      ],
+      [
+        "FAISS",
+        ""
+      ],
+      [
+        "BM25",
+        ""
+      ],
+      [
+        "Hugging Face",
+        "huggingface"
+      ],
+      [
+        "Flask",
+        "flask"
+      ],
+      [
+        "Next.js",
+        "nextdotjs"
+      ],
+      [
+        "React",
+        "react"
+      ]
+    ]
   },
   {
     "slug": "End-to-End-AutoML-Platform",
@@ -60,27 +120,127 @@
       "Experiment",
       "Compare"
     ],
-    "asset": "automl"
+    "asset": "automl",
+    "logos": [
+      [
+        "Python",
+        "python"
+      ],
+      [
+        "FastAPI",
+        "fastapi"
+      ],
+      [
+        "React",
+        "react"
+      ],
+      [
+        "pandas",
+        "pandas"
+      ],
+      [
+        "scikit-learn",
+        "scikitlearn"
+      ],
+      [
+        "Parquet",
+        "apacheparquet"
+      ],
+      [
+        "SQLite",
+        "sqlite"
+      ]
+    ]
   },
   {
     "slug": "IDRISS-DAM",
     "name": "Idriss I Dam",
     "field": "Reservoir forecasting",
     "summary": "Collaborative forecasting research with classical ML, recurrent networks and Streamlit.",
-    "stack": "Python · LSTM · GRU · Streamlit"
+    "stack": "Python · LSTM · GRU · Streamlit",
+    "logos": [
+      [
+        "Python",
+        "python"
+      ],
+      [
+        "scikit-learn",
+        "scikitlearn"
+      ],
+      [
+        "TensorFlow",
+        "tensorflow"
+      ],
+      [
+        "XGBoost",
+        ""
+      ],
+      [
+        "Streamlit",
+        "streamlit"
+      ]
+    ]
   },
   {
     "slug": "CLV-Risk-Intelligence",
     "name": "CLV Risk Intelligence",
     "field": "Predictive risk analytics",
     "summary": "Random Forest regression, residual bootstrap and prediction intervals in an interactive Dash dashboard.",
-    "stack": "scikit-learn · Dash · Plotly"
+    "stack": "scikit-learn · Dash · Plotly",
+    "logos": [
+      [
+        "Python",
+        "python"
+      ],
+      [
+        "scikit-learn",
+        "scikitlearn"
+      ],
+      [
+        "Dash",
+        "plotly"
+      ],
+      [
+        "Plotly",
+        "plotly"
+      ],
+      [
+        "NumPy",
+        "numpy"
+      ]
+    ]
   },
   {
     "slug": "IDS-IoT",
     "name": "IDS-IoT",
     "field": "Industrial IoT monitoring",
     "summary": "Simulated industrial IoT monitoring and defensive anomaly classification with machine learning.",
-    "stack": "SVM · MQTT · Node-RED · Flask"
+    "stack": "SVM · MQTT · Node-RED · Flask",
+    "logos": [
+      [
+        "Python",
+        "python"
+      ],
+      [
+        "scikit-learn",
+        "scikitlearn"
+      ],
+      [
+        "MQTT",
+        "mqtt"
+      ],
+      [
+        "Node-RED",
+        "nodered"
+      ],
+      [
+        "Flask",
+        "flask"
+      ],
+      [
+        "SQLite",
+        "sqlite"
+      ]
+    ]
   }
 ]

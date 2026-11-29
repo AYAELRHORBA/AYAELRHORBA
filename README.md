@@ -41,6 +41,8 @@ I approach engineering as a complete lifecycle — from ingestion and data quali
 
 Collaborative streaming analytics platform for simulated Amazon reviews: ingestion, distributed NLP inference, storage and orchestration.
 
+![Python](https://img.shields.io/badge/Python-713956?style=flat-square&logo=python&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-614681?style=flat-square&logo=apachekafka&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-84506E?style=flat-square&logo=apachespark&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-713956?style=flat-square&logo=mongodb&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-614681?style=flat-square&logo=apacheairflow&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-84506E?style=flat-square&logo=mlflow&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-713956?style=flat-square&logo=docker&logoColor=white)
+
 **Stack:** Kafka · PySpark · MongoDB · Airflow · MLflow · Docker
 
 *Forked repository · [Upstream](https://github.com/Ibnibrahym-meriem/Amazon-Reviews-Sentiment-Analysis-BigData)*
@@ -55,6 +57,8 @@ Collaborative streaming analytics platform for simulated Amazon reviews: ingesti
 </picture>
 
 Applied AI research comparing dense, sparse, hybrid and query-adaptive retrieval for defensive rule authoring and structural assessment.
+
+![Python](https://img.shields.io/badge/Python-713956?style=flat-square&logo=python&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-614681?style=flat-square) ![BM25](https://img.shields.io/badge/BM25-84506E?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-713956?style=flat-square&logo=huggingface&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-614681?style=flat-square&logo=flask&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-84506E?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-713956?style=flat-square&logo=react&logoColor=white)
 
 **Stack:** FAISS · BM25 · Sentence Transformers · LLMs · Flask
 
@@ -71,17 +75,37 @@ Applied AI research comparing dense, sparse, hybrid and query-adaptive retrieval
 
 Full-stack data science workspace for dataset ingestion, preprocessing, exploratory visualization, model comparison and reporting.
 
+![Python](https://img.shields.io/badge/Python-713956?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-614681?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-84506E?style=flat-square&logo=react&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-713956?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-614681?style=flat-square&logo=scikitlearn&logoColor=white) ![Parquet](https://img.shields.io/badge/Parquet-84506E?style=flat-square&logo=apacheparquet&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-713956?style=flat-square&logo=sqlite&logoColor=white)
+
 **Stack:** FastAPI · React · pandas · scikit-learn · Parquet
 
 *Forked repository · [Upstream](https://github.com/ElMansouriAya/No-Code-ML-Platform)*
 
 ### More engineering experiments
 
-| Project | Focus |
-| --- | --- |
-| [Idriss I Dam](https://github.com/AYAELRHORBA/IDRISS-DAM) | Collaborative forecasting research with classical ML, recurrent networks and Streamlit. |
-| [CLV Risk Intelligence](https://github.com/AYAELRHORBA/CLV-Risk-Intelligence) | Random Forest regression, residual bootstrap and prediction intervals in an interactive Dash dashboard. |
-| [IDS-IoT](https://github.com/AYAELRHORBA/IDS-IoT) | Simulated industrial IoT monitoring and defensive anomaly classification with machine learning. |
+#### [Idriss I Dam](https://github.com/AYAELRHORBA/IDRISS-DAM)
+
+Collaborative forecasting research with classical ML, recurrent networks and Streamlit.
+
+![Python](https://img.shields.io/badge/Python-713956?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-614681?style=flat-square&logo=scikitlearn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-84506E?style=flat-square&logo=tensorflow&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-713956?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-614681?style=flat-square&logo=streamlit&logoColor=white)
+
+**Stack:** Python · LSTM · GRU · Streamlit
+
+#### [CLV Risk Intelligence](https://github.com/AYAELRHORBA/CLV-Risk-Intelligence)
+
+Random Forest regression, residual bootstrap and prediction intervals in an interactive Dash dashboard.
+
+![Python](https://img.shields.io/badge/Python-713956?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-614681?style=flat-square&logo=scikitlearn&logoColor=white) ![Dash](https://img.shields.io/badge/Dash-84506E?style=flat-square&logo=plotly&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-713956?style=flat-square&logo=plotly&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-614681?style=flat-square&logo=numpy&logoColor=white)
+
+**Stack:** scikit-learn · Dash · Plotly
+
+#### [IDS-IoT](https://github.com/AYAELRHORBA/IDS-IoT)
+
+Simulated industrial IoT monitoring and defensive anomaly classification with machine learning.
+
+![Python](https://img.shields.io/badge/Python-713956?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-614681?style=flat-square&logo=scikitlearn&logoColor=white) ![MQTT](https://img.shields.io/badge/MQTT-84506E?style=flat-square&logo=mqtt&logoColor=white) ![Node-RED](https://img.shields.io/badge/Node--RED-713956?style=flat-square&logo=nodered&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-614681?style=flat-square&logo=flask&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-84506E?style=flat-square&logo=sqlite&logoColor=white)
+
+**Stack:** SVM · MQTT · Node-RED · Flask
 
 ## Engineering toolkit
 
@@ -103,7 +127,11 @@ Full-stack data science workspace for dataset ingestion, preprocessing, explorat
 
 **Agentic AI Workflow Orchestration** — exploring LangGraph, MCP, RAG, human approval and auditability.
 
+![Python](https://img.shields.io/badge/Python-713956?style=flat-square&logo=python&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-614681?style=flat-square&logo=langgraph&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-84506E?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-713956?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-614681?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-84506E?style=flat-square&logo=docker&logoColor=white)
+
 **Cloud Lakehouse & Data Quality** — exploring AWS S3, PySpark, Airflow and quality gates across Bronze, Silver and Gold layers.
+
+![AWS S3](https://img.shields.io/badge/AWS%20S3-713956?style=flat-square&logo=amazons3&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-614681?style=flat-square&logo=apachespark&logoColor=white) ![Airflow](https://img.shields.io/badge/Airflow-84506E?style=flat-square&logo=apacheairflow&logoColor=white) ![Great Expectations](https://img.shields.io/badge/Great%20Expectations-713956?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-614681?style=flat-square&logo=docker&logoColor=white)
 
 Both are in development; the diagrams represent target designs, not deployed systems.
 
@@ -124,6 +152,6 @@ Both are in development; the diagrams represent target designs, not deployed sys
 
 **✦ Curiosity in every detail. Engineering in every decision. ✦**
 
-<sub>Original code-generated SVGs · light and dark variants · static alternatives · no external image APIs</sub>
+<sub>Original code-generated SVGs · light and dark variants · static alternatives · locally generated architecture art · Shields.io technology badges</sub>
 
 </div>
