@@ -3,7 +3,7 @@
 <h1>Aya El Rhorba</h1>
 <p><strong>AI &amp; Data Engineering</strong> &nbsp; ✦ &nbsp; ROSE ATLAS</p>
 
-<img src="assets/rose-v3/hero.svg" alt="Animated rose and lavender intelligence network" width="760">
+<img src="assets/rose-v3/hero-refined.svg" alt="Animated rose and lavender intelligence network" width="760">
 
 <p><em>Engineering data. Orchestrating intelligence.</em></p>
 
