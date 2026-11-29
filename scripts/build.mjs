@@ -144,6 +144,9 @@ return '<path class="'+(get("class")||"ink")+'" transform="translate('+x+' '+y+'
 });
 }
 
+// Stabilize floating-point coordinates across JavaScript runtimes.
+for(const [file,content] of Object.entries(files))if(file.endsWith(".svg"))files[file]=content.replace(/-?\d+\.\d{6,}(?:e[+-]?\d+)?/gi,n=>String(Math.round(Number(n)*1e5)/1e5));
+
 return files;
 }
 const root=path.resolve(import.meta.dirname,'..');
