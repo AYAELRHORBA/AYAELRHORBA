@@ -4,7 +4,7 @@ function generate(projects){
 const files={};
 const esc=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
 const colors=["#b65a92","#9561c2","#a7704d"];
-const text=(x,y,v,sz=16,cl="ink",anchor="middle",weight=600)=>`<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="Arial,Helvetica,sans-serif" font-size="${sz}" font-weight="${weight}" class="${cl}">${esc(v)}</text>`;
+const text=(x,y,v,sz=16,cl="ink",anchor="middle",weight=600)=>`<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="${weight>=600?"Georgia, serif":"Verdana, sans-serif"}" font-size="${sz}" font-weight="${weight}" class="${cl}">${esc(v)}</text>`;
 const svg=(w,h,title,body)=>`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img"><title>${esc(title)}</title><defs><linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#bc6a9d"/><stop offset=".5" stop-color="#9d73d1"/><stop offset="1" stop-color="#c48d6a"/></linearGradient><radialGradient id="glow"><stop stop-color="#d788b8" stop-opacity=".28"/><stop offset="1" stop-color="#d788b8" stop-opacity="0"/></radialGradient></defs><style>.ink{fill:#875079}.muted{fill:#856b89}.rose{fill:#b05288}.lilac{fill:#8955b6}.gold{fill:#97613c}.pulse{animation:breath 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.dash{animation:dash 14s linear infinite}@keyframes breath{50%{opacity:.4;transform:scale(1.13)}}@keyframes dash{to{stroke-dashoffset:-96}}@media(prefers-color-scheme:dark){.ink{fill:#efc5e4}.muted{fill:#c5a9d2}.rose{fill:#f19acb}.lilac{fill:#c8a7fb}.gold{fill:#edbc99}}@media(prefers-reduced-motion:reduce){.moving{display:none}.pulse,.dash{animation:none}}</style>${body}</svg>`;
 const path=(d,c="#b47da6",width=1.5,extra="")=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" ${extra}/>`;
 const spark=(x,y,r=5,c="#c18a68")=>`<path d="M${x} ${y-r}Q${x+1} ${y-1} ${x+r} ${y}Q${x+1} ${y+1} ${x} ${y+r}Q${x-1} ${y+1} ${x-r} ${y}Q${x-1} ${y-1} ${x} ${y-r}Z" fill="${c}"/>`;
@@ -36,22 +36,15 @@ const review=()=>{let b=connection("M112 80C168 80 173 53 230 53",0)+connection(
 const retrieval=()=>{let b=connection("M110 85C165 85 162 43 220 43",0)+connection("M110 85C165 85 162 124 220 124",1)+connection("M290 43C350 43 347 85 395 85",2)+connection("M290 124C350 124 347 85 395 85",1)+connection("M465 85H645",0);b+=node(75,85,"doc","Query","",colors[0]);b+=glyph("search",255,43,colors[1])+text(255,78,"Semantic",15,"lilac");b+=glyph("search",255,124,colors[2])+text(255,159,"Lexical",15,"gold");b+=node(430,85,"brain","LLM","",colors[1])+node(680,85,"check","Assessment","",colors[0]);b+=text(546,71,"context",11,"muted");return svg(760,174,"Hybrid retrieval and generation architecture",b);};
 const automl=()=>{let b=connection("M110 65H226",0)+connection("M300 65C350 65 346 39 395 39",1)+connection("M300 65C350 65 346 103 395 103",2)+connection("M465 39C535 39 538 65 645 65",1)+connection("M465 103C535 103 538 65 645 65",0);b+=node(75,65,"db","Dataset","",colors[0])+node(263,65,"sliders","Prepare","",colors[1])+glyph("model",430,39,colors[2])+text(430,68,"Train",14,"gold")+glyph("chart",430,103,colors[0])+text(430,134,"Compare",14,"rose")+node(680,65,"check","Evaluate","",colors[1]);return svg(760,150,"No-code machine learning workflow",b);};
 const separator=()=>{let b=path("M40 10C190 10 290 10 350 10","url(#ribbon)",1.1,'opacity=".6"')+path("M410 10H720","url(#ribbon)",1.1,'opacity=".6"')+spark(380,10,7,colors[0])+spark(366,10,3,colors[1])+spark(394,10,3,colors[2]);return svg(760,20,"Decorative separator",b);};
-const wordmark=()=>{
-const glyphs={A:[34,"M2 43L17 2L32 43M8 28H26"],Y:[34,"M2 2L17 24L32 2M17 24V43"],E:[29,"M27 2H3V43H27M3 22H23"],L:[28,"M3 2V43H26"],R:[33,"M3 43V2H17C35 2 35 23 17 23H3M17 23L31 43"],H:[35,"M3 2V43M32 2V43M3 22H32"],O:[36,"M18 2C-2 2 -2 43 18 43C38 43 38 2 18 2Z"],B:[33,"M3 43V2H17C33 2 33 22 17 22H3M17 22C36 22 36 43 17 43H3"]};
-const name="AYA EL RHORBA",gap=9,space=20;let total=0;
-for(const ch of name)total+=ch===" "?space:glyphs[ch][0]+gap;
-total-=gap;let x=(580-total)/2,body="";
-for(const ch of name){if(ch===" "){x+=space;continue;}const [w,d]=glyphs[ch];body+=`<g transform="translate(${x} 9)"><path d="${d}" fill="none" stroke="url(#ribbon)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>`;x+=w+gap;}
-return svg(580,62,"AYA EL RHORBA",body);
-};
-const assets={"name-wordmark":wordmark(),"hero-refined":hero(),systems:linear([["db","Ingest","Sources"],["sliders","Prepare","Quality"],["brain","Model","Intelligence"],["cloud","Serve","Applications"],["chart","Observe","Feedback"]],"Engineering lifecycle"),reviewflow:review(),retrieval:retrieval(),automl:automl(),idriss:linear([["water","Reservoir","Observations"],["model","Forecast","ML / DL"],["chart","Explore","Scenarios"]],"Reservoir forecasting"),clv:linear([["db","Customer data",""],["model","Predict",""],["chart","Quantify risk",""]],"Customer lifetime value"),iot:linear([["network","IoT events",""],["model","Classify",""],["shield","Monitor",""]],"Industrial monitoring"),agentic:linear([["doc","Plan",""],["search","Retrieve",""],["check","Approve",""],["compute","Act",""]],"Target agentic workflow"),lakehouse:linear([["cloud","Ingest",""],["layers","Bronze",""],["layers","Silver",""],["layers","Gold",""]],"Target lakehouse workflow"),divider:separator()};
+const wordmark=()=>svg(620,76,"AYA EL RHORBA",`<style>.name{fill:#a26591}@media(prefers-color-scheme:dark){.name{fill:#f0c4df}}</style><text x="310" y="52" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="43" font-weight="700" letter-spacing="2.4" class="name">AYA EL RHORBA</text>`);
+const assets={"name-editorial":wordmark(),"hero-refined":hero(),systems:linear([["db","Ingest","Sources"],["sliders","Prepare","Quality"],["brain","Model","Intelligence"],["cloud","Serve","Applications"],["chart","Observe","Feedback"]],"Engineering lifecycle"),reviewflow:review(),retrieval:retrieval(),automl:automl(),idriss:linear([["water","Reservoir","Observations"],["model","Forecast","ML / DL"],["chart","Explore","Scenarios"]],"Reservoir forecasting"),clv:linear([["db","Customer data",""],["model","Predict",""],["chart","Quantify risk",""]],"Customer lifetime value"),iot:linear([["network","IoT events",""],["model","Classify",""],["shield","Monitor",""]],"Industrial monitoring"),agentic:linear([["doc","Plan",""],["search","Retrieve",""],["check","Approve",""],["compute","Act",""]],"Target agentic workflow"),lakehouse:linear([["cloud","Ingest",""],["layers","Bronze",""],["layers","Silver",""],["layers","Gold",""]],"Target lakehouse workflow"),divider:separator()};
 for(const [name,content] of Object.entries(assets))files[`assets/rose-v3/${name}.svg`]=content;
 const pic=(n,alt,width=760)=>`<img src="assets/rose-v3/${n}.svg" alt="${esc(alt)}" width="${width}">`;
 const badges=items=>items.filter(([,id])=>id).map(([name])=>`<img src="assets/rose-v2/stack/${name.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/-$/,"")}.svg" alt="${esc(name)}" title="${esc(name)}" width="42" height="42">`).join(" &nbsp; ");
 const secondary=["idriss","clv","iot"];
 files["README.md"]=`<div align="center">
 
-<h1>${pic("name-wordmark","AYA EL RHORBA",530)}</h1>
+<h1>${pic("name-editorial","AYA EL RHORBA",510)}</h1>
 <p><strong>AI &amp; Data Engineering</strong> &nbsp; ✦ &nbsp; ROSE ATLAS</p>
 
 ${pic("hero-refined","Animated rose and lavender intelligence network")}
@@ -118,6 +111,25 @@ ${pic("divider","",760)}
 
 </div>
 `;
+const typeAsset=(id,label,kind="section",center=false)=>{
+const title=kind==="section",sub=kind==="sub",italic=kind==="tagline";
+const size=title?28:sub?17:italic?19:23;
+const width=Math.min(740,Math.max(100,Math.ceil(label.length*size*.72+(title?44:18))));
+const height=title?43:sub?27:italic?32:35;
+const mark=title?spark(9,20,5,"#b65a92"):"";
+const x=center?width/2:title?24:3,anchor=center?"middle":"start";
+files["assets/rose-v3/type-"+id+".svg"]=svg(width,height,label,`<style>.display{fill:#98628c}@media(prefers-color-scheme:dark){.display{fill:#edc2e1}}</style>${mark}<text x="${x}" y="${title?30:sub?19:italic?23:26}" text-anchor="${anchor}" font-family="Georgia, 'Times New Roman', serif" font-size="${size}" font-weight="${italic?400:700}" font-style="${italic?"italic":"normal"}" class="display">${esc(label)}</text>`);
+return `<img src="assets/rose-v3/type-${id}.svg" alt="${esc(label)}" width="${width}" height="${height}">`;
+};
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+let md=files["README.md"];
+md=md.replace(/^## (.+)$/gm,(_,title)=>{const label=title.replace(/^✦\s*/,""),id=slug(label);return `<a name="${id}"></a>\n\n<h2>${typeAsset(id,label)}</h2>`;});
+md=md.replace(/^### (.*?)\[([^\]]+)\]\((https:\/\/github\.com\/[^)]+)\)$/gm,(_,prefix,name,url)=>`<h3><a href="${esc(url)}">${typeAsset("project-"+slug(name),(prefix+name).trim(),"project")}</a></h3>`);
+md=md.replace(/^### (.+)$/gm,(_,label)=>`<h3>${typeAsset("project-"+slug(label),label,"project")}</h3>`);
+md=md.replace("<p><strong>AI &amp; Data Engineering</strong> &nbsp; ✦ &nbsp; ROSE ATLAS</p>",`<p>${typeAsset("subtitle","AI & Data Engineering  ·  ROSE ATLAS","sub",true)}</p>`);
+md=md.replace("<p><em>Engineering data. Orchestrating intelligence.</em></p>",`<p>${typeAsset("tagline","Engineering data. Orchestrating intelligence.","tagline",true)}</p>`);
+files["README.md"]=md;
+
 return files;
 }
 const root=path.resolve(import.meta.dirname,'..');
