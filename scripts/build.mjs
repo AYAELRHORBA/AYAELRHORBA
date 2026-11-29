@@ -2,31 +2,103 @@ import fs from 'node:fs';
 import path from 'node:path';
 function generate(projects){
 const files={};
-const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
-const themes={dark:{bg:"#170f23",surface:"#24162f",ink:"#fff1f9",muted:"#d5b8d7",rose:"#ff9ec8",lilac:"#c4a4ff",gold:"#f8d5a6",line:"#674461"},light:{bg:"#fff4fa",surface:"#fffdfd",ink:"#391b42",muted:"#76516c",rose:"#b82d70",lilac:"#7443b7",gold:"#925316",line:"#e3b8d1"}};
-const wrap=(p,title,desc,w,h,body)=>`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img"><title>${esc(title)}</title><desc>${esc(desc)}</desc><g font-family="Arial,Helvetica,sans-serif">${body.replace(/<rect\b[^>]*\/>/g,"").replaceAll('fill="'+p.surface+'"','fill="none"')}</g></svg>`;
-const t=(x,y,s,size,c,weight=400,extra="")=>`<text x="${x}" y="${y}" font-size="${size}" font-weight="${weight}" fill="${c}" ${extra}>${esc(s)}</text>`;
-const sparkle=(x,y,r,p)=>`<path d="M${x} ${y-r}Q${x+1} ${y-1} ${x+r} ${y}Q${x+1} ${y+1} ${x} ${y+r}Q${x-1} ${y+1} ${x-r} ${y}Q${x-1} ${y-1} ${x} ${y-r}Z" fill="${p.gold}" opacity=".88"/>`;
-const moving=(d,p,animated,i=0)=>animated?`<circle r="4" fill="${p.rose}"><animateMotion path="${d}" dur="${4+i*.7}s" begin="-${i*.8}s" repeatCount="indefinite"/></circle>`:`<circle cx="0" cy="0" r="0" fill="${p.rose}"/>`;
-for(const [theme,p] of Object.entries(themes))for(const animated of [true,false]){
-const suffix=(animated?"":"-static")+"-"+theme;
-const paths=["M575 178 Q680 35 827 124 Q890 174 827 226 Q690 290 575 178","M575 178 Q705 300 827 124","M575 178 Q690 70 827 226","M670 91 L760 176 L670 265"];
-let orbit=paths.map((d,i)=>`<path d="${d}" stroke="${i%2?p.lilac:p.rose}" stroke-width="1.2" opacity=".65" fill="none"/>${moving(d,p,animated,i)}`).join("");
-orbit+=`<circle cx="758" cy="176" r="89" fill="none" stroke="${p.line}" stroke-dasharray="3 7"/><circle cx="758" cy="176" r="62" fill="${p.surface}" stroke="${p.rose}" stroke-width="1.5"/><circle cx="758" cy="176" r="44" fill="none" stroke="${p.lilac}" stroke-dasharray="2 6"/>${t(758,169,"AI",31,p.ink,700,'text-anchor="middle"')}${t(758,191,"× DATA",11,p.rose,700,'text-anchor="middle" letter-spacing="2"')}`;
-[[575,178],[670,91],[670,265],[827,124],[827,226],[760,176]].forEach(([x,y],i)=>{if(i!==5)orbit+=`<circle cx="${x}" cy="${y}" r="9" fill="${p.surface}" stroke="${p.lilac}"/><circle cx="${x}" cy="${y}" r="3" fill="${p.rose}"/>`});
-files["assets/hero"+suffix+".svg"]=wrap(p,"ROSE ATLAS — Aya El Rhorba","Animated orbital network connecting data and intelligence.",960,320,`${t(40,48,"✦  R O S E   A T L A S",15,p.rose,700)}${t(40,112,"Aya El Rhorba",51,p.ink,700)}${t(42,153,"AI & DATA ENGINEERING",18,p.lilac,700,'letter-spacing="2"')}${t(42,197,"From raw signals to",24,p.muted)}${t(42,227,"reliable intelligence.",26,p.ink,700)}<rect x="42" y="255" width="310" height="30" rx="15" fill="${p.surface}" stroke="${p.line}"/>${t(57,275,"BUILD · LEARN · EXPERIMENT · ITERATE",11,p.rose,700)}${orbit}${sparkle(534,65,9,p)}${sparkle(875,64,12,p)}${sparkle(900,260,8,p)}${sparkle(592,277,6,p)}`);
-const pipeline=(title,kicker,nodes,labels)=>{const xs=nodes.map((_,i)=>100+i*760/(nodes.length-1));let content="";for(let i=0;i<nodes.length;i++){const x=xs[i],accent=i%2?p.lilac:p.rose;content+=`<circle cx="${x}" cy="41" r="19" fill="none" stroke="${accent}" stroke-width="1.5"/><circle cx="${x}" cy="41" r="4" fill="${accent}"/>${t(x,91,nodes[i],18,p.ink,700,'text-anchor="middle"')}${t(x,113,labels[i],14,p.muted,400,'text-anchor="middle"')}`;if(i<nodes.length-1){const d=`M${x+23} 41 H${xs[i+1]-23}`;content+=`<path d="${d}" stroke="${p.line}" stroke-width="1.5" stroke-dasharray="3 5" fill="none"/>${moving(d,p,animated,i)}`;}}return wrap(p,title,"Illustrative engineering flow.",960,135,content);};
-files["assets/systems"+suffix+".svg"]=pipeline("From data to decisions","01 / SYSTEM THINKING",["INGEST","TRANSFORM","MODEL","SERVE","OBSERVE"],["Sources","Quality","Intelligence","Applications","Feedback"]);
-for(const pr of projects.filter(x=>x.asset))files["assets/"+pr.asset+suffix+".svg"]=pipeline(pr.name+"  /  "+pr.field,"SELECTED ENGINEERING WORK",pr.nodes,pr.labels);
-const frontier=`${t(30,40,"02 / RESEARCH FRONTIER",13,p.rose,700,'letter-spacing="2"')}${t(30,75,"Two systems in development",28,p.ink,700)}${[["Agentic AI","LangGraph · MCP · RAG","Plan → retrieve → approve → act"],["Cloud Lakehouse","AWS S3 · PySpark · Airflow","Bronze → Silver → Gold"]].map((a,i)=>{let x=30+i*464;let d=`M${x+25} 179 H${x+410}`;return `<rect x="${x}" y="96" width="436" height="119" rx="18" fill="${p.surface}" stroke="${i?p.lilac:p.rose}"/>${t(x+20,126,a[0],23,p.ink,700)}${t(x+20,149,a[1],14,p.muted)}<path d="${d}" stroke="${p.line}" stroke-width="2"/>${moving(d,p,animated,i)}${t(x+20,201,a[2],12,p.rose,700)}${sparkle(x+409,122,9,p)}`}).join("")}`;
-files["assets/frontier"+suffix+".svg"]=wrap(p,"Research frontier","Two planned engineering systems, explicitly in development.",960,240,frontier);
-const counts=[projects.length,projects.filter(x=>x.fork).length,2];
-const cards=counts.map((n,i)=>{let x=30+i*310;return `<rect x="${x}" y="82" width="280" height="99" rx="15" fill="${p.surface}" stroke="${p.line}"/>${t(x+18,121,String(n).padStart(2,"0"),34,i===1?p.lilac:p.rose,700)}${t(x+18,153,["SELECTED REPOSITORIES","ACKNOWLEDGED FORKS","RESEARCH DIRECTIONS"][i],12,p.ink,700)}${sparkle(x+253,106,7,p)}`}).join("");
-files["assets/telemetry"+suffix+".svg"]=wrap(p,"Portfolio inventory","Counts from the curated project inventory, not account-wide statistics.",960,205,`${t(30,44,"PORTFOLIO TELEMETRY",18,p.ink,700,'letter-spacing="2"')}${t(930,44,"CURATED INVENTORY",11,p.rose,700,'text-anchor="end"')}${cards}`);
-}
-const pic=(n,alt)=>`<picture>\n  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/${n}-static-dark.svg">\n  <source media="(prefers-reduced-motion: reduce)" srcset="assets/${n}-static-light.svg">\n  <source media="(prefers-color-scheme: light)" srcset="assets/${n}-light.svg">\n  <img src="assets/${n}-dark.svg" alt="${esc(alt)}" width="100%">\n</picture>`;
-const badges=(items)=>items.filter(([,id])=>id).map(([name])=>{const id=name.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/-$/,"");const img=`<img src="assets/stack/${id}.svg" alt="${esc(name)}" title="${esc(name)}" width="38" height="38">`;return ["apache-kafka","flask","next-js","mcp"].includes(id)?`<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/${id}-dark.svg">${img}</picture>`:img;}).join("&nbsp; ");
-files["README.md"]=`<div align="center">\n\n${pic("hero","Rose Atlas — Aya El Rhorba, AI and Data Engineering")}\n\n**Engineering data. Orchestrating intelligence.**\n\n[Selected work](#selected-work) · [Toolkit](#engineering-toolkit) · [Research](#research-frontier) · [Repositories](https://github.com/AYAELRHORBA?tab=repositories)\n\n</div>\n\n## A little about my work\n\nI'm an AI & Data Science student exploring the intersection of reliable data systems, applied machine learning and intelligent automation. I enjoy connecting raw data to useful decisions through reproducible pipelines, thoughtful evaluation and practical applications.\n\n## System thinking\n\n${pic("systems","Ingest, transform, model, serve and observe")}\n\nI approach engineering as a complete lifecycle — from ingestion and data quality to modeling, delivery and feedback.\n\n## Selected work\n\n${projects.slice(0,3).map((pr,i)=>`### ${String(i+1).padStart(2,"0")} / [${pr.name} — ${pr.field}](https://github.com/AYAELRHORBA/${pr.slug})\n\n${pic(pr.asset,pr.name+" illustrative architecture")}\n\n${pr.summary}\n\n${badges(pr.logos)}\n\n**Stack:** ${pr.stack}\n\n*Forked repository · [Upstream](https://github.com/${pr.fork})*`).join("\n\n")}\n\n### More engineering experiments\n\n${projects.slice(3).map(pr=>`#### [${pr.name}](https://github.com/AYAELRHORBA/${pr.slug})\n\n${pr.summary}\n\n${badges(pr.logos)}\n\n**Stack:** ${pr.stack}`).join("\n\n")}\n\n## Engineering toolkit\n\n| Domain | Technologies |\n| --- | --- |\n| Data engineering | Python · SQL · PySpark · Kafka · Airflow · MongoDB · PostgreSQL |\n| Applied AI | scikit-learn · TensorFlow · NLP · Sentence Transformers · FAISS · BM25 |\n| Applications | FastAPI · Flask · React · Streamlit · Dash |\n| Analytics & operations | pandas · NumPy · Power BI · MLflow · Docker · Git |\n\n## Research frontier\n\n${pic("frontier","Agentic AI and cloud lakehouse project directions")}\n\n**Agentic AI Workflow Orchestration** — exploring LangGraph, MCP, RAG, human approval and auditability.\n\n${badges([["LangGraph","langgraph"],["MCP","modelcontextprotocol"],["FastAPI","fastapi"],["PostgreSQL","postgresql"]])}\n\n**Cloud Lakehouse & Data Quality** — exploring AWS S3, PySpark, Airflow and quality gates across Bronze, Silver and Gold layers.\n\n${badges([["AWS S3","amazons3"],["PySpark","apachespark"],["Airflow","apacheairflow"],["Docker","docker"]])}\n\nBoth are in development; the diagrams represent target designs, not deployed systems.\n\n## Portfolio telemetry\n\n${pic("telemetry","Six curated repositories, three forks and two research directions")}\n\n<sub>Generated from the curated project inventory. Illustrative diagrams are not live operational metrics.</sub>\n\n---\n\n<div align="center">\n\n**✦ Curiosity in every detail. Engineering in every decision. ✦**\n\n<sub>Original code-generated SVGs · light and dark variants · static alternatives · locally hosted technology icons</sub>\n\n</div>\n`;
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const palette=['#ab618e','#9862ba','#b07a50'];
+const svg=(w,h,title,body)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img"><title>${esc(title)}</title><style>.signal{animation:travel 3s linear infinite;transform-box:view-box;transform-origin:0 0}@keyframes travel{from{transform:translateX(0)}to{transform:translateX(var(--distance))}}@media(prefers-reduced-motion:reduce){.signal{animation:none}.orbit{display:none}}</style>${body}</svg>`;
+const text=(x,y,v,size=17,c=palette[0])=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="${size}" fill="${c}">${esc(v)}</text>`;
+const flow=(nodes,title)=>{const w=640,h=96,xs=nodes.map((_,i)=>65+i*510/(nodes.length-1));let body='';for(let i=0;i<nodes.length;i++){let x=xs[i],c=palette[i%3];if(i<nodes.length-1){const a=x+17,b=xs[i+1]-17;body+=`<path d="M${a} 31H${b}" fill="none" stroke="#ad88a4" stroke-width="1.6" stroke-dasharray="3 5"/><circle class="signal" cx="${a}" cy="31" r="3.4" fill="${c}" style="--distance:${b-a}px;animation-delay:-${i*.7}s"/>`;}body+=`<circle cx="${x}" cy="31" r="13" fill="none" stroke="${c}" stroke-width="2"/><circle cx="${x}" cy="31" r="4" fill="${c}"/>${text(x,70,nodes[i],17,c)}`;}return svg(w,h,title,body);};
+const hero=()=>{let body='';const points=[[70,73],[176,31],[180,113],[320,73],[460,31],[460,113],[570,73]];for(const [i,j] of [[0,1],[0,2],[1,3],[2,3],[3,4],[3,5],[4,6],[5,6],[1,2],[4,5]]){const [a,b]=[points[i],points[j]];body+=`<path d="M${a[0]} ${a[1]}L${b[0]} ${b[1]}" fill="none" stroke="${palette[(i+j)%3]}" stroke-width="1.5" opacity=".8"/>`;}for(let i=0;i<points.length;i++){const [x,y]=points[i],c=palette[i%3];body+=`<circle cx="${x}" cy="${y}" r="${i===3?21:7}" fill="none" stroke="${c}" stroke-width="2"/><circle cx="${x}" cy="${y}" r="${i===3?8:3}" fill="${c}"/>`;}body+=`<circle cx="320" cy="73" r="31" fill="none" stroke="#ab618e" stroke-dasharray="2 6"/><circle class="orbit" r="4" fill="#b07a50"><animateMotion path="M70 73L176 31L320 73L460 113L570 73" dur="5s" repeatCount="indefinite"/></circle><circle class="orbit" r="3" fill="#9862ba"><animateMotion path="M570 73L460 31L320 73L180 113L70 73" dur="6s" repeatCount="indefinite"/></circle>`;return svg(640,144,'Intelligence network',body);};
+const assets={'hero':hero(),'systems':flow(['INGEST','PREPARE','MODEL','SERVE','OBSERVE'],'Engineering lifecycle'),'reviewflow':flow(['KAFKA','SPARK','MONGODB','ANALYTICS'],'ReviewFlow'),'retrieval':flow(['QUERY','RETRIEVE','GENERATE','ASSESS'],'YARAGen'),'automl':flow(['DATASET','PREPARE','TRAIN','EVALUATE'],'DataFlow'),'agentic':flow(['PLAN','RETRIEVE','APPROVE','ACT'],'Agentic AI'),'lakehouse':flow(['INGEST','BRONZE','SILVER','GOLD'],'Cloud Lakehouse')};
+for(const [name,content] of Object.entries(assets))files[`assets/rose-v2/${name}.svg`]=content;
+const pic=(n,alt)=>`<img src="assets/rose-v2/${n}.svg" alt="${esc(alt)}" width="640">`;
+const badges=(items)=>items.filter(([,id])=>id).map(([name])=>`<img src="assets/rose-v2/stack/${name.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/-$/,"")}.svg" alt="${esc(name)}" title="${esc(name)}" width="36" height="36">`).join(" &nbsp; ");
+files["README.md"]=`<h1 align="center">Aya El Rhorba</h1>
+
+<p align="center"><strong>AI &amp; Data Engineering</strong> · ROSE ATLAS ✦</p>
+
+<p align="center">
+${pic("hero","Animated intelligence network")}
+</p>
+
+<p align="center"><em>Engineering data. Orchestrating intelligence.</em></p>
+
+<p align="center"><a href="#selected-work">Selected work</a> · <a href="#engineering-toolkit">Toolkit</a> · <a href="#research-frontier">Research</a> · <a href="https://github.com/AYAELRHORBA?tab=repositories">Repositories</a></p>
+
+## A little about my work
+
+I'm an AI & Data Science student exploring the intersection of reliable data systems, applied machine learning and intelligent automation. I enjoy connecting raw data to useful decisions through reproducible pipelines, thoughtful evaluation and practical applications.
+
+## System thinking
+
+${pic("systems","Engineering lifecycle: ingest, prepare, model, serve, observe")}
+
+I approach engineering as a complete lifecycle — from ingestion and data quality to modeling, delivery and feedback.
+
+## Selected work
+
+${projects.slice(0,3).map((pr,i)=>`### ${String(i+1).padStart(2,"0")} / [${pr.name} — ${pr.field}](https://github.com/AYAELRHORBA/${pr.slug})
+
+${pr.summary}
+
+${pic(pr.asset,pr.name+" illustrative architecture: "+pr.nodes.join(" → "))}
+
+${badges(pr.logos)}
+
+**Stack:** ${pr.stack}
+
+*Forked repository · [Upstream](https://github.com/${pr.fork})*`).join("\n\n")}
+
+### More engineering experiments
+
+${projects.slice(3).map(pr=>`#### [${pr.name}](https://github.com/AYAELRHORBA/${pr.slug})
+
+${pr.summary}
+
+${badges(pr.logos)}
+
+**Stack:** ${pr.stack}`).join("\n\n")}
+
+## Engineering toolkit
+
+| Domain | Technologies |
+| --- | --- |
+| Data engineering | Python · SQL · PySpark · Kafka · Airflow · MongoDB · PostgreSQL |
+| Applied AI | scikit-learn · TensorFlow · NLP · Sentence Transformers · FAISS · BM25 |
+| Applications | FastAPI · Flask · React · Streamlit · Dash |
+| Analytics & operations | pandas · NumPy · Power BI · MLflow · Docker · Git |
+
+## Research frontier
+
+### Agentic AI Workflow Orchestration
+
+Exploring LangGraph, MCP, RAG, human approval and auditability.
+
+${pic("agentic","Target agent workflow: plan, retrieve, approve, act")}
+
+${badges([["LangGraph","langgraph"],["MCP","modelcontextprotocol"],["FastAPI","fastapi"],["PostgreSQL","postgresql"]])}
+
+### Cloud Lakehouse & Data Quality
+
+Exploring AWS S3, PySpark, Airflow and quality gates across Bronze, Silver and Gold layers.
+
+${pic("lakehouse","Target lakehouse flow: ingest, bronze, silver, gold")}
+
+${badges([["AWS S3","amazons3"],["PySpark","apachespark"],["Airflow","apacheairflow"],["Docker","docker"]])}
+
+Both are in development; the diagrams represent target designs, not deployed systems.
+
+## Portfolio telemetry
+
+**${projects.length}** selected repositories · **${projects.filter(x=>x.fork).length}** acknowledged forks · **2** research directions
+
+<sub>Curated portfolio inventory, not account-wide activity statistics.</sub>
+
+---
+
+<p align="center"><strong>✦ Curiosity in every detail. Engineering in every decision. ✦</strong></p>
+
+<p align="center"><sub>Original animated SVGs · transparent graphics · locally hosted technology logos</sub></p>
+`;
 return files;
 }
 const root=path.resolve(import.meta.dirname,'..');
