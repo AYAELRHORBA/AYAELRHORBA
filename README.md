@@ -41,7 +41,7 @@ I approach engineering as a complete lifecycle — from ingestion and data quali
 
 Collaborative streaming analytics platform for simulated Amazon reviews: ingestion, distributed NLP inference, storage and orchestration.
 
-![Python](https://img.shields.io/badge/Python-713956?style=flat-square&logo=python&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-614681?style=flat-square&logo=apachekafka&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-84506E?style=flat-square&logo=apachespark&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-713956?style=flat-square&logo=mongodb&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-614681?style=flat-square&logo=apacheairflow&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-84506E?style=flat-square&logo=mlflow&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-713956?style=flat-square&logo=docker&logoColor=white)
+<img src="assets/stack/python.svg" alt="Python" width="94" height="54"> <img src="assets/stack/apache-kafka.svg" alt="Apache Kafka" width="94" height="54"> <img src="assets/stack/pyspark.svg" alt="PySpark" width="94" height="54"> <img src="assets/stack/mongodb.svg" alt="MongoDB" width="94" height="54"> <img src="assets/stack/apache-airflow.svg" alt="Apache Airflow" width="94" height="54"> <img src="assets/stack/mlflow.svg" alt="MLflow" width="94" height="54"> <img src="assets/stack/docker.svg" alt="Docker" width="94" height="54">
 
 **Stack:** Kafka · PySpark · MongoDB · Airflow · MLflow · Docker
 
@@ -58,7 +58,7 @@ Collaborative streaming analytics platform for simulated Amazon reviews: ingesti
 
 Applied AI research comparing dense, sparse, hybrid and query-adaptive retrieval for defensive rule authoring and structural assessment.
 
-![Python](https://img.shields.io/badge/Python-713956?style=flat-square&logo=python&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-614681?style=flat-square) ![BM25](https://img.shields.io/badge/BM25-84506E?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-713956?style=flat-square&logo=huggingface&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-614681?style=flat-square&logo=flask&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-84506E?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-713956?style=flat-square&logo=react&logoColor=white)
+<img src="assets/stack/python.svg" alt="Python" width="94" height="54"> <img src="assets/stack/faiss.svg" alt="FAISS" width="94" height="54"> <img src="assets/stack/bm25.svg" alt="BM25" width="94" height="54"> <img src="assets/stack/hugging-face.svg" alt="Hugging Face" width="94" height="54"> <img src="assets/stack/flask.svg" alt="Flask" width="94" height="54"> <img src="assets/stack/next-js.svg" alt="Next.js" width="94" height="54"> <img src="assets/stack/react.svg" alt="React" width="94" height="54">
 
 **Stack:** FAISS · BM25 · Sentence Transformers · LLMs · Flask
 
@@ -75,7 +75,7 @@ Applied AI research comparing dense, sparse, hybrid and query-adaptive retrieval
 
 Full-stack data science workspace for dataset ingestion, preprocessing, exploratory visualization, model comparison and reporting.
 
-![Python](https://img.shields.io/badge/Python-713956?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-614681?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-84506E?style=flat-square&logo=react&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-713956?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-614681?style=flat-square&logo=scikitlearn&logoColor=white) ![Parquet](https://img.shields.io/badge/Parquet-84506E?style=flat-square&logo=apacheparquet&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-713956?style=flat-square&logo=sqlite&logoColor=white)
+<img src="assets/stack/python.svg" alt="Python" width="94" height="54"> <img src="assets/stack/fastapi.svg" alt="FastAPI" width="94" height="54"> <img src="assets/stack/react.svg" alt="React" width="94" height="54"> <img src="assets/stack/pandas.svg" alt="pandas" width="94" height="54"> <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" width="94" height="54"> <img src="assets/stack/parquet.svg" alt="Parquet" width="94" height="54"> <img src="assets/stack/sqlite.svg" alt="SQLite" width="94" height="54">
 
 **Stack:** FastAPI · React · pandas · scikit-learn · Parquet
 
@@ -87,7 +87,7 @@ Full-stack data science workspace for dataset ingestion, preprocessing, explorat
 
 Collaborative forecasting research with classical ML, recurrent networks and Streamlit.
 
-![Python](https://img.shields.io/badge/Python-713956?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-614681?style=flat-square&logo=scikitlearn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-84506E?style=flat-square&logo=tensorflow&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-713956?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-614681?style=flat-square&logo=streamlit&logoColor=white)
+<img src="assets/stack/python.svg" alt="Python" width="94" height="54"> <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" width="94" height="54"> <img src="assets/stack/tensorflow.svg" alt="TensorFlow" width="94" height="54"> <img src="assets/stack/xgboost.svg" alt="XGBoost" width="94" height="54"> <img src="assets/stack/streamlit.svg" alt="Streamlit" width="94" height="54">
 
 **Stack:** Python · LSTM · GRU · Streamlit
 
@@ -95,7 +95,7 @@ Collaborative forecasting research with classical ML, recurrent networks and Str
 
 Random Forest regression, residual bootstrap and prediction intervals in an interactive Dash dashboard.
 
-![Python](https://img.shields.io/badge/Python-713956?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-614681?style=flat-square&logo=scikitlearn&logoColor=white) ![Dash](https://img.shields.io/badge/Dash-84506E?style=flat-square&logo=plotly&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-713956?style=flat-square&logo=plotly&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-614681?style=flat-square&logo=numpy&logoColor=white)
+<img src="assets/stack/python.svg" alt="Python" width="94" height="54"> <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" width="94" height="54"> <img src="assets/stack/dash.svg" alt="Dash" width="94" height="54"> <img src="assets/stack/plotly.svg" alt="Plotly" width="94" height="54"> <img src="assets/stack/numpy.svg" alt="NumPy" width="94" height="54">
 
 **Stack:** scikit-learn · Dash · Plotly
 
@@ -103,7 +103,7 @@ Random Forest regression, residual bootstrap and prediction intervals in an inte
 
 Simulated industrial IoT monitoring and defensive anomaly classification with machine learning.
 
-![Python](https://img.shields.io/badge/Python-713956?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-614681?style=flat-square&logo=scikitlearn&logoColor=white) ![MQTT](https://img.shields.io/badge/MQTT-84506E?style=flat-square&logo=mqtt&logoColor=white) ![Node-RED](https://img.shields.io/badge/Node--RED-713956?style=flat-square&logo=nodered&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-614681?style=flat-square&logo=flask&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-84506E?style=flat-square&logo=sqlite&logoColor=white)
+<img src="assets/stack/python.svg" alt="Python" width="94" height="54"> <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" width="94" height="54"> <img src="assets/stack/mqtt.svg" alt="MQTT" width="94" height="54"> <img src="assets/stack/node-red.svg" alt="Node-RED" width="94" height="54"> <img src="assets/stack/flask.svg" alt="Flask" width="94" height="54"> <img src="assets/stack/sqlite.svg" alt="SQLite" width="94" height="54">
 
 **Stack:** SVM · MQTT · Node-RED · Flask
 
@@ -127,11 +127,11 @@ Simulated industrial IoT monitoring and defensive anomaly classification with ma
 
 **Agentic AI Workflow Orchestration** — exploring LangGraph, MCP, RAG, human approval and auditability.
 
-![Python](https://img.shields.io/badge/Python-713956?style=flat-square&logo=python&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-614681?style=flat-square&logo=langgraph&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-84506E?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-713956?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-614681?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-84506E?style=flat-square&logo=docker&logoColor=white)
+<img src="assets/stack/python.svg" alt="Python" width="94" height="54"> <img src="assets/stack/langgraph.svg" alt="LangGraph" width="94" height="54"> <img src="assets/stack/mcp.svg" alt="MCP" width="94" height="54"> <img src="assets/stack/fastapi.svg" alt="FastAPI" width="94" height="54"> <img src="assets/stack/postgresql.svg" alt="PostgreSQL" width="94" height="54"> <img src="assets/stack/docker.svg" alt="Docker" width="94" height="54">
 
 **Cloud Lakehouse & Data Quality** — exploring AWS S3, PySpark, Airflow and quality gates across Bronze, Silver and Gold layers.
 
-![AWS S3](https://img.shields.io/badge/AWS%20S3-713956?style=flat-square&logo=amazons3&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-614681?style=flat-square&logo=apachespark&logoColor=white) ![Airflow](https://img.shields.io/badge/Airflow-84506E?style=flat-square&logo=apacheairflow&logoColor=white) ![Great Expectations](https://img.shields.io/badge/Great%20Expectations-713956?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-614681?style=flat-square&logo=docker&logoColor=white)
+<img src="assets/stack/aws-s3.svg" alt="AWS S3" width="94" height="54"> <img src="assets/stack/pyspark.svg" alt="PySpark" width="94" height="54"> <img src="assets/stack/airflow.svg" alt="Airflow" width="94" height="54"> <img src="assets/stack/great-expectations.svg" alt="Great Expectations" width="94" height="54"> <img src="assets/stack/docker.svg" alt="Docker" width="94" height="54">
 
 Both are in development; the diagrams represent target designs, not deployed systems.
 
@@ -152,6 +152,6 @@ Both are in development; the diagrams represent target designs, not deployed sys
 
 **✦ Curiosity in every detail. Engineering in every decision. ✦**
 
-<sub>Original code-generated SVGs · light and dark variants · static alternatives · locally generated architecture art · Shields.io technology badges</sub>
+<sub>Original code-generated SVGs · light and dark variants · static alternatives · locally hosted technology icons</sub>
 
 </div>
