@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Aya El Rhorba</h1>
+<h1><img src="assets/rose-v3/name-wordmark.svg" alt="AYA EL RHORBA" width="530"></h1>
 <p><strong>AI &amp; Data Engineering</strong> &nbsp; ✦ &nbsp; ROSE ATLAS</p>
 
 <img src="assets/rose-v3/hero-refined.svg" alt="Animated rose and lavender intelligence network" width="760">
