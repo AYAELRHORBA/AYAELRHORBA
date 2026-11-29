@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "ReviewFlow-DataEngineering",
+    "name": "ReviewFlow",
+    "field": "Streaming sentiment intelligence",
+    "summary": "Collaborative streaming analytics platform for simulated Amazon reviews: ingestion, distributed NLP inference, storage and orchestration.",
+    "stack": "Kafka · PySpark · MongoDB · Airflow · MLflow · Docker",
+    "fork": "Ibnibrahym-meriem/Amazon-Reviews-Sentiment-Analysis-BigData",
+    "nodes": [
+      "KAFKA",
+      "SPARK",
+      "MONGODB",
+      "ANALYTICS"
+    ],
+    "labels": [
+      "Ingest",
+      "Enrich",
+      "Persist",
+      "Observe"
+    ],
+    "asset": "reviewflow"
+  },
+  {
+    "slug": "YARAGen-Agent",
+    "name": "YARAGen",
+    "field": "Retrieval-augmented intelligence",
+    "summary": "Applied AI research comparing dense, sparse, hybrid and query-adaptive retrieval for defensive rule authoring and structural assessment.",
+    "stack": "FAISS · BM25 · Sentence Transformers · LLMs · Flask",
+    "fork": "ElMansouriAya/yara-rag-generator",
+    "nodes": [
+      "QUERY",
+      "RETRIEVE",
+      "GENERATE",
+      "ASSESS"
+    ],
+    "labels": [
+      "Understand",
+      "Context",
+      "Inference",
+      "Review"
+    ],
+    "asset": "retrieval"
+  },
+  {
+    "slug": "End-to-End-AutoML-Platform",
+    "name": "DataFlow",
+    "field": "No-code machine learning",
+    "summary": "Full-stack data science workspace for dataset ingestion, preprocessing, exploratory visualization, model comparison and reporting.",
+    "stack": "FastAPI · React · pandas · scikit-learn · Parquet",
+    "fork": "ElMansouriAya/No-Code-ML-Platform",
+    "nodes": [
+      "DATASET",
+      "PREPARE",
+      "TRAIN",
+      "EVALUATE"
+    ],
+    "labels": [
+      "Load",
+      "Transform",
+      "Experiment",
+      "Compare"
+    ],
+    "asset": "automl"
+  },
+  {
+    "slug": "IDRISS-DAM",
+    "name": "Idriss I Dam",
+    "field": "Reservoir forecasting",
+    "summary": "Collaborative forecasting research with classical ML, recurrent networks and Streamlit.",
+    "stack": "Python · LSTM · GRU · Streamlit"
+  },
+  {
+    "slug": "CLV-Risk-Intelligence",
+    "name": "CLV Risk Intelligence",
+    "field": "Predictive risk analytics",
+    "summary": "Random Forest regression, residual bootstrap and prediction intervals in an interactive Dash dashboard.",
+    "stack": "scikit-learn · Dash · Plotly"
+  },
+  {
+    "slug": "IDS-IoT",
+    "name": "IDS-IoT",
+    "field": "Industrial IoT monitoring",
+    "summary": "Simulated industrial IoT monitoring and defensive anomaly classification with machine learning.",
+    "stack": "SVM · MQTT · Node-RED · Flask"
+  }
+]

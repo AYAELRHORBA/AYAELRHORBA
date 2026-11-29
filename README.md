@@ -1,90 +1,129 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Animated futuristic AI and Data Engineering introduction" width="100%" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero-static-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-static-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-dark.svg" alt="Rose Atlas — Aya El Rhorba, AI and Data Engineering" width="100%">
+</picture>
 
-<br/>
+**Engineering data. Orchestrating intelligence.**
 
-**Designing intelligent systems where data engineering meets machine learning, research and real-world applications.**
-
-[![Explore Projects](https://img.shields.io/badge/EXPLORE-SELECTED_PROJECTS-20C9D7?style=for-the-badge&labelColor=0C1727)](#featured-work)
-[![Source Code](https://img.shields.io/badge/VIEW-ALL_REPOSITORIES-8897F5?style=for-the-badge&labelColor=0C1727)](https://github.com/AYAELRHORBA?tab=repositories)
+[Selected work](#selected-work) · [Toolkit](#engineering-toolkit) · [Research](#research-frontier) · [Repositories](https://github.com/AYAELRHORBA?tab=repositories)
 
 </div>
 
-## `01 // ABOUT THE ENGINEER`
+## A little about my work
 
-I'm **Aya El Rhorba**, an **AI & Data Science student** interested in the full lifecycle of intelligent applications—from transforming raw datasets and orchestrating distributed pipelines to building predictive models, agentic workflows, APIs and interactive platforms.
+I'm an AI & Data Science student exploring the intersection of reliable data systems, applied machine learning and intelligent automation. I enjoy connecting raw data to useful decisions through reproducible pipelines, thoughtful evaluation and practical applications.
 
-My portfolio connects several disciplines through hands-on projects:
+## System thinking
 
-- **AI & agentic systems:** retrieval-augmented generation, model evaluation, and automated ML workflows.
-- **Data engineering:** distributed processing, streaming ingestion, orchestration, storage, and ML experiment tracking.
-- **Applied machine learning:** predictive modeling, deep learning, statistical inference, and uncertainty estimation.
-- **Software engineering:** backend services, data-driven dashboards, and multi-agent simulations.
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/systems-static-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/systems-static-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/systems-light.svg">
+  <img src="assets/systems-dark.svg" alt="Ingest, transform, model, serve and observe" width="100%">
+</picture>
 
-<div align="center">
-<img src="./assets/workflow.svg" alt="Animated five-stage data engineering workflow" width="100%" />
-</div>
+I approach engineering as a complete lifecycle — from ingestion and data quality to modeling, delivery and feedback.
 
-## `02 // FEATURED WORK`
+## Selected work
 
-> Six selected projects, six different engineering challenges. Each one links to its real source repository.
+### 01 / [ReviewFlow — Streaming sentiment intelligence](https://github.com/AYAELRHORBA/ReviewFlow-DataEngineering)
 
-<table>
-<tr><td width="50%">
-<a href="https://github.com/AYAELRHORBA/ReviewFlow-DataEngineering"><img src="./assets/reviewflow.svg" alt="ReviewFlow: Big Data Engineering" width="100%" /></a>
-<p><b>Real-time Amazon reviews analytics</b><br/>Apache Kafka → Spark Structured Streaming → MongoDB, with Airflow orchestration and MLflow experiment tracking.</p>
-</td><td width="50%">
-<a href="https://github.com/AYAELRHORBA/YARAGen-Agent"><img src="./assets/yaragen.svg" alt="YARAGen Agent: Agentic RAG" width="100%" /></a>
-<p><b>Agentic RAG for YARA rule drafting</b><br/>Combines FAISS semantic retrieval, BM25 keyword search, LLM generation and a validation-oriented retry workflow.</p>
-</td></tr>
-<tr><td>
-<a href="https://github.com/AYAELRHORBA/End-to-End-AutoML-Platform"><img src="./assets/dataflow.svg" alt="DataFlow: Automated Machine Learning" width="100%" /></a>
-<p><b>End-to-end no-code AutoML platform</b><br/>A React and FastAPI application for dataset ingestion, preprocessing, visual exploration, and training selected ML models.</p>
-</td><td>
-<a href="https://github.com/AYAELRHORBA/IDRISS-DAM"><img src="./assets/idriss.svg" alt="IDRISS-DAM: Reservoir Forecasting" width="100%" /></a>
-<p><b>Intelligent reservoir forecasting</b><br/>Machine Learning and Deep Learning experiments integrated into an interactive Streamlit decision-support interface.</p>
-</td></tr>
-<tr><td>
-<a href="https://github.com/AYAELRHORBA/CLV-Risk-Intelligence"><img src="./assets/clv.svg" alt="CLV Risk Intelligence: Insurance Analytics" width="100%" /></a>
-<p><b>Insurance CLV prediction & uncertainty</b><br/>Random Forest regression, residual bootstrap, prediction intervals, and statistical validation through Dash.</p>
-</td><td>
-<a href="https://github.com/AYAELRHORBA/DAM-SMA"><img src="./assets/sma.svg" alt="DAM-SMA: Multi-Agent Systems" width="100%" /></a>
-<p><b>Coordinated multi-agent simulation</b><br/>Java and MaDKit agent-based architecture for dam monitoring and flood-response decision scenarios.</p>
-</td></tr>
-</table>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/reviewflow-static-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/reviewflow-static-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/reviewflow-light.svg">
+  <img src="assets/reviewflow-dark.svg" alt="ReviewFlow illustrative architecture" width="100%">
+</picture>
 
-## `03 // TECHNICAL TOOLBOX`
+Collaborative streaming analytics platform for simulated Amazon reviews: ingestion, distributed NLP inference, storage and orchestration.
 
-| Domain | Technologies and methods |
-| :-- | :-- |
-| **Programming** | `Python` · `Java` · `SQL` · `C/C++` · `JavaScript` |
-| **AI / Machine Learning** | `scikit-learn` · `PyTorch` · `TensorFlow/Keras` · `Transformers` · `RAG` · `NLP` |
-| **Data Engineering** | `PySpark` · `Apache Kafka` · `Apache Airflow` · `MongoDB` · `ETL/ELT` |
-| **Applications & MLOps** | `FastAPI` · `Flask` · `React` · `Docker` · `MLflow` |
-| **Analytics** | `pandas` · `NumPy` · `Plotly` · `Dash` · `Streamlit` · `Power BI` |
+**Stack:** Kafka · PySpark · MongoDB · Airflow · MLflow · Docker
 
-<sub>Technologies reflect practical project and academic experience at different proficiency levels.</sub>
+*Forked repository · [Upstream](https://github.com/Ibnibrahym-meriem/Amazon-Reviews-Sentiment-Analysis-BigData)*
 
-## `04 // CURRENT FOCUS`
+### 02 / [YARAGen — Retrieval-augmented intelligence](https://github.com/AYAELRHORBA/YARAGen-Agent)
 
-```yaml
-engineering_focus:
-  - Reliable, scalable data pipelines
-  - Agentic AI and retrieval evaluation
-  - End-to-end ML systems
-  - Predictive analytics and uncertainty modeling
-  - Clean APIs and reproducible applications
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/retrieval-static-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/retrieval-static-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/retrieval-light.svg">
+  <img src="assets/retrieval-dark.svg" alt="YARAGen illustrative architecture" width="100%">
+</picture>
 
-approach: "learn deeply → build carefully → test → iterate"
-```
+Applied AI research comparing dense, sparse, hybrid and query-adaptive retrieval for defensive rule authoring and structural assessment.
+
+**Stack:** FAISS · BM25 · Sentence Transformers · LLMs · Flask
+
+*Forked repository · [Upstream](https://github.com/ElMansouriAya/yara-rag-generator)*
+
+### 03 / [DataFlow — No-code machine learning](https://github.com/AYAELRHORBA/End-to-End-AutoML-Platform)
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/automl-static-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/automl-static-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/automl-light.svg">
+  <img src="assets/automl-dark.svg" alt="DataFlow illustrative architecture" width="100%">
+</picture>
+
+Full-stack data science workspace for dataset ingestion, preprocessing, exploratory visualization, model comparison and reporting.
+
+**Stack:** FastAPI · React · pandas · scikit-learn · Parquet
+
+*Forked repository · [Upstream](https://github.com/ElMansouriAya/No-Code-ML-Platform)*
+
+### More engineering experiments
+
+| Project | Focus |
+| --- | --- |
+| [Idriss I Dam](https://github.com/AYAELRHORBA/IDRISS-DAM) | Collaborative forecasting research with classical ML, recurrent networks and Streamlit. |
+| [CLV Risk Intelligence](https://github.com/AYAELRHORBA/CLV-Risk-Intelligence) | Random Forest regression, residual bootstrap and prediction intervals in an interactive Dash dashboard. |
+| [IDS-IoT](https://github.com/AYAELRHORBA/IDS-IoT) | Simulated industrial IoT monitoring and defensive anomaly classification with machine learning. |
+
+## Engineering toolkit
+
+| Domain | Technologies |
+| --- | --- |
+| Data engineering | Python · SQL · PySpark · Kafka · Airflow · MongoDB · PostgreSQL |
+| Applied AI | scikit-learn · TensorFlow · NLP · Sentence Transformers · FAISS · BM25 |
+| Applications | FastAPI · Flask · React · Streamlit · Dash |
+| Analytics & operations | pandas · NumPy · Power BI · MLflow · Docker · Git |
+
+## Research frontier
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/frontier-static-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/frontier-static-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/frontier-light.svg">
+  <img src="assets/frontier-dark.svg" alt="Agentic AI and cloud lakehouse project directions" width="100%">
+</picture>
+
+**Agentic AI Workflow Orchestration** — exploring LangGraph, MCP, RAG, human approval and auditability.
+
+**Cloud Lakehouse & Data Quality** — exploring AWS S3, PySpark, Airflow and quality gates across Bronze, Silver and Gold layers.
+
+Both are in development; the diagrams represent target designs, not deployed systems.
+
+## Portfolio telemetry
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/telemetry-static-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/telemetry-static-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/telemetry-light.svg">
+  <img src="assets/telemetry-dark.svg" alt="Six curated repositories, three forks and two research directions" width="100%">
+</picture>
+
+<sub>Generated from the curated project inventory. Illustrative diagrams are not live operational metrics.</sub>
 
 ---
 
 <div align="center">
 
-**`BUILD DIFFERENT. THINK SYSTEMS. SHIP INTELLIGENCE.`**
+**✦ Curiosity in every detail. Engineering in every decision. ✦**
 
-<sub>Created with Markdown and original animated SVG code. No photographs, stock graphics or JavaScript required.</sub>
+<sub>Original code-generated SVGs · light and dark variants · static alternatives · no external image APIs</sub>
 
 </div>
