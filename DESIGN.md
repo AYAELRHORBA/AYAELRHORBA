@@ -1,3 +1,3 @@
 # Rose Atlas
 
-A feminine, futuristic engineering identity: midnight plum, rose, lavender and champagne. The orbital hero symbolizes AI and data systems; the signal-flow cards represent conceptual architectures. Each component has light, dark and static variants. Diagrams are intentionally illustrative; counts come from curated repository metadata, not fabricated live metrics.
+Transparent, unframed SVG motion. Rose, lavender and champagne accents, with native Markdown for essential text. Distinct conceptual engineering illustrations for each project, original transparent brand marks, and explicit research status. Keep source attribution in discreet project links. Test on light and dark backgrounds and reduced motion.

@@ -1,97 +1,104 @@
-<h1 align="center">Aya El Rhorba</h1>
+<div align="center">
 
-<p align="center"><strong>AI &amp; Data Engineering</strong> · ROSE ATLAS ✦</p>
+<h1>Aya El Rhorba</h1>
+<p><strong>AI &amp; Data Engineering</strong> &nbsp; ✦ &nbsp; ROSE ATLAS</p>
 
-<p align="center">
-<img src="assets/rose-v2/hero.svg" alt="Animated intelligence network" width="640">
-</p>
+<img src="assets/rose-v3/hero.svg" alt="Animated rose and lavender intelligence network" width="760">
 
-<p align="center"><em>Engineering data. Orchestrating intelligence.</em></p>
+<p><em>Engineering data. Orchestrating intelligence.</em></p>
 
-<p align="center"><a href="#selected-work">Selected work</a> · <a href="#engineering-toolkit">Toolkit</a> · <a href="#research-frontier">Research</a> · <a href="https://github.com/AYAELRHORBA?tab=repositories">Repositories</a></p>
+<a href="#selected-work">Selected work</a> &nbsp; · &nbsp; <a href="#engineering-toolkit">Toolkit</a> &nbsp; · &nbsp; <a href="#research-frontier">Research</a> &nbsp; · &nbsp; <a href="https://github.com/AYAELRHORBA?tab=repositories">Repositories</a>
 
-## A little about my work
+</div>
+
+## ✦ About my work
 
 I'm an AI & Data Science student exploring the intersection of reliable data systems, applied machine learning and intelligent automation. I enjoy connecting raw data to useful decisions through reproducible pipelines, thoughtful evaluation and practical applications.
 
-## System thinking
+**From data to decisions**
 
-<img src="assets/rose-v2/systems.svg" alt="Engineering lifecycle: ingest, prepare, model, serve, observe" width="640">
-
-I approach engineering as a complete lifecycle — from ingestion and data quality to modeling, delivery and feedback.
+<img src="assets/rose-v3/systems.svg" alt="Ingest, prepare, model, serve and observe" width="760">
 
 ## Selected work
 
-### 01 / [ReviewFlow — Streaming sentiment intelligence](https://github.com/AYAELRHORBA/ReviewFlow-DataEngineering)
+### 01 / [ReviewFlow](https://github.com/AYAELRHORBA/ReviewFlow-DataEngineering)
+**Streaming sentiment intelligence**
 
 Collaborative streaming analytics platform for simulated Amazon reviews: ingestion, distributed NLP inference, storage and orchestration.
 
-<img src="assets/rose-v2/reviewflow.svg" alt="ReviewFlow illustrative architecture: KAFKA → SPARK → MONGODB → ANALYTICS" width="640">
+<img src="assets/rose-v3/reviewflow.svg" alt="ReviewFlow conceptual system architecture" width="760">
 
-<img src="assets/rose-v2/stack/apache-kafka.svg" alt="Apache Kafka" title="Apache Kafka" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/pyspark.svg" alt="PySpark" title="PySpark" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/mongodb.svg" alt="MongoDB" title="MongoDB" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/apache-airflow.svg" alt="Apache Airflow" title="Apache Airflow" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/mlflow.svg" alt="MLflow" title="MLflow" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/docker.svg" alt="Docker" title="Docker" width="36" height="36">
+<img src="assets/rose-v2/stack/apache-kafka.svg" alt="Apache Kafka" title="Apache Kafka" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/pyspark.svg" alt="PySpark" title="PySpark" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/mongodb.svg" alt="MongoDB" title="MongoDB" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/apache-airflow.svg" alt="Apache Airflow" title="Apache Airflow" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/mlflow.svg" alt="MLflow" title="MLflow" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/docker.svg" alt="Docker" title="Docker" width="42" height="42">
 
-**Stack:** Apache Kafka · PySpark · MongoDB · Apache Airflow · MLflow · Docker
+<sub>Apache Kafka · PySpark · MongoDB · Apache Airflow · MLflow · Docker · <a href="https://github.com/Ibnibrahym-meriem/Amazon-Reviews-Sentiment-Analysis-BigData">Project source</a></sub>
 
-*Forked repository · [Upstream](https://github.com/Ibnibrahym-meriem/Amazon-Reviews-Sentiment-Analysis-BigData)*
+<img src="assets/rose-v3/divider.svg" alt="" width="760">
 
-### 02 / [YARAGen — Retrieval-augmented intelligence](https://github.com/AYAELRHORBA/YARAGen-Agent)
+### 02 / [YARAGen](https://github.com/AYAELRHORBA/YARAGen-Agent)
+**Retrieval-augmented intelligence**
 
 Applied AI research comparing dense, sparse, hybrid and query-adaptive retrieval for defensive rule authoring and structural assessment.
 
-<img src="assets/rose-v2/retrieval.svg" alt="YARAGen illustrative architecture: QUERY → RETRIEVE → GENERATE → ASSESS" width="640">
+<img src="assets/rose-v3/retrieval.svg" alt="YARAGen conceptual system architecture" width="760">
 
-<img src="assets/rose-v2/stack/python.svg" alt="Python" title="Python" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/hugging-face.svg" alt="Hugging Face" title="Hugging Face" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/flask.svg" alt="Flask" title="Flask" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/next-js.svg" alt="Next.js" title="Next.js" width="36" height="36">
+<img src="assets/rose-v2/stack/python.svg" alt="Python" title="Python" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/hugging-face.svg" alt="Hugging Face" title="Hugging Face" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/flask.svg" alt="Flask" title="Flask" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/next-js.svg" alt="Next.js" title="Next.js" width="42" height="42">
 
-**Stack:** Python · Hugging Face · Flask · Next.js
+<sub>Python · Hugging Face · Flask · Next.js · <a href="https://github.com/ElMansouriAya/yara-rag-generator">Project source</a></sub>
 
-*Forked repository · [Upstream](https://github.com/ElMansouriAya/yara-rag-generator)*
+<img src="assets/rose-v3/divider.svg" alt="" width="760">
 
-### 03 / [DataFlow — No-code machine learning](https://github.com/AYAELRHORBA/End-to-End-AutoML-Platform)
+### 03 / [DataFlow](https://github.com/AYAELRHORBA/End-to-End-AutoML-Platform)
+**No-code machine learning**
 
 Full-stack data science workspace for dataset ingestion, preprocessing, exploratory visualization, model comparison and reporting.
 
-<img src="assets/rose-v2/automl.svg" alt="DataFlow illustrative architecture: DATASET → PREPARE → TRAIN → EVALUATE" width="640">
+<img src="assets/rose-v3/automl.svg" alt="DataFlow conceptual system architecture" width="760">
 
-<img src="assets/rose-v2/stack/fastapi.svg" alt="FastAPI" title="FastAPI" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/react.svg" alt="React" title="React" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/pandas.svg" alt="pandas" title="pandas" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/scikit-learn.svg" alt="scikit-learn" title="scikit-learn" width="36" height="36">
+<img src="assets/rose-v2/stack/fastapi.svg" alt="FastAPI" title="FastAPI" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/react.svg" alt="React" title="React" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/pandas.svg" alt="pandas" title="pandas" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/scikit-learn.svg" alt="scikit-learn" title="scikit-learn" width="42" height="42">
 
-**Stack:** FastAPI · React · pandas · scikit-learn
+<sub>FastAPI · React · pandas · scikit-learn · <a href="https://github.com/ElMansouriAya/No-Code-ML-Platform">Project source</a></sub>
 
-*Forked repository · [Upstream](https://github.com/ElMansouriAya/No-Code-ML-Platform)*
+## More engineering experiments
 
-### More engineering experiments
-
-#### [Idriss I Dam](https://github.com/AYAELRHORBA/IDRISS-DAM)
+### [Idriss I Dam](https://github.com/AYAELRHORBA/IDRISS-DAM)
 
 Collaborative forecasting research with classical ML, recurrent networks and Streamlit.
 
-<img src="assets/rose-v2/stack/scikit-learn.svg" alt="scikit-learn" title="scikit-learn" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/tensorflow.svg" alt="TensorFlow" title="TensorFlow" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/streamlit.svg" alt="Streamlit" title="Streamlit" width="36" height="36">
+<img src="assets/rose-v3/idriss.svg" alt="Idriss I Dam conceptual workflow" width="600">
 
-**Stack:** scikit-learn · TensorFlow · Streamlit
+<img src="assets/rose-v2/stack/scikit-learn.svg" alt="scikit-learn" title="scikit-learn" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/tensorflow.svg" alt="TensorFlow" title="TensorFlow" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/streamlit.svg" alt="Streamlit" title="Streamlit" width="42" height="42">
 
-#### [CLV Risk Intelligence](https://github.com/AYAELRHORBA/CLV-Risk-Intelligence)
+<sub>scikit-learn · TensorFlow · Streamlit</sub>
+
+### [CLV Risk Intelligence](https://github.com/AYAELRHORBA/CLV-Risk-Intelligence)
 
 Random Forest regression, residual bootstrap and prediction intervals in an interactive Dash dashboard.
 
-<img src="assets/rose-v2/stack/python.svg" alt="Python" title="Python" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/scikit-learn.svg" alt="scikit-learn" title="scikit-learn" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/plotly.svg" alt="Plotly" title="Plotly" width="36" height="36">
+<img src="assets/rose-v3/clv.svg" alt="CLV Risk Intelligence conceptual workflow" width="600">
 
-**Stack:** Python · scikit-learn · Plotly
+<img src="assets/rose-v2/stack/python.svg" alt="Python" title="Python" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/scikit-learn.svg" alt="scikit-learn" title="scikit-learn" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/plotly.svg" alt="Plotly" title="Plotly" width="42" height="42">
 
-#### [IDS-IoT](https://github.com/AYAELRHORBA/IDS-IoT)
+<sub>Python · scikit-learn · Plotly</sub>
+
+### [IDS-IoT](https://github.com/AYAELRHORBA/IDS-IoT)
 
 Simulated industrial IoT monitoring and defensive anomaly classification with machine learning.
 
-<img src="assets/rose-v2/stack/scikit-learn.svg" alt="scikit-learn" title="scikit-learn" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/mqtt.svg" alt="MQTT" title="MQTT" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/node-red.svg" alt="Node-RED" title="Node-RED" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/flask.svg" alt="Flask" title="Flask" width="36" height="36">
+<img src="assets/rose-v3/iot.svg" alt="IDS-IoT conceptual workflow" width="600">
 
-**Stack:** scikit-learn · MQTT · Node-RED · Flask
+<img src="assets/rose-v2/stack/scikit-learn.svg" alt="scikit-learn" title="scikit-learn" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/mqtt.svg" alt="MQTT" title="MQTT" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/node-red.svg" alt="Node-RED" title="Node-RED" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/flask.svg" alt="Flask" title="Flask" width="42" height="42">
+
+<sub>scikit-learn · MQTT · Node-RED · Flask</sub>
 
 ## Engineering toolkit
 
-| Domain | Technologies |
-| --- | --- |
-| Data engineering | Python · SQL · PySpark · Kafka · Airflow · MongoDB · PostgreSQL |
-| Applied AI | scikit-learn · TensorFlow · NLP · Sentence Transformers · FAISS · BM25 |
-| Applications | FastAPI · Flask · React · Streamlit · Dash |
-| Analytics & operations | pandas · NumPy · Power BI · MLflow · Docker · Git |
+**Data systems** &nbsp; · &nbsp; Python, SQL, PySpark, Kafka, Airflow, MongoDB, PostgreSQL
+
+**Intelligent systems** &nbsp; · &nbsp; scikit-learn, TensorFlow, NLP, Sentence Transformers, FAISS, BM25
+
+**Engineering & delivery** &nbsp; · &nbsp; FastAPI, Flask, React, Docker, MLflow, Git
+
+**Analytics & applications** &nbsp; · &nbsp; pandas, NumPy, Power BI, Streamlit, Dash
 
 ## Research frontier
 
@@ -99,28 +106,26 @@ Simulated industrial IoT monitoring and defensive anomaly classification with ma
 
 Exploring LangGraph, MCP, RAG, human approval and auditability.
 
-<img src="assets/rose-v2/agentic.svg" alt="Target agent workflow: plan, retrieve, approve, act" width="640">
+<img src="assets/rose-v3/agentic.svg" alt="Target workflow: plan, retrieve, approve, act" width="760">
 
-<img src="assets/rose-v2/stack/langgraph.svg" alt="LangGraph" title="LangGraph" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/mcp.svg" alt="MCP" title="MCP" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/fastapi.svg" alt="FastAPI" title="FastAPI" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36">
+<img src="assets/rose-v2/stack/langgraph.svg" alt="LangGraph" title="LangGraph" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/mcp.svg" alt="MCP" title="MCP" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/fastapi.svg" alt="FastAPI" title="FastAPI" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="42" height="42">
 
 ### Cloud Lakehouse & Data Quality
 
 Exploring AWS S3, PySpark, Airflow and quality gates across Bronze, Silver and Gold layers.
 
-<img src="assets/rose-v2/lakehouse.svg" alt="Target lakehouse flow: ingest, bronze, silver, gold" width="640">
+<img src="assets/rose-v3/lakehouse.svg" alt="Target lakehouse architecture" width="760">
 
-<img src="assets/rose-v2/stack/aws-s3.svg" alt="AWS S3" title="AWS S3" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/pyspark.svg" alt="PySpark" title="PySpark" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/airflow.svg" alt="Airflow" title="Airflow" width="36" height="36"> &nbsp; <img src="assets/rose-v2/stack/docker.svg" alt="Docker" title="Docker" width="36" height="36">
+<img src="assets/rose-v2/stack/aws-s3.svg" alt="AWS S3" title="AWS S3" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/pyspark.svg" alt="PySpark" title="PySpark" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/airflow.svg" alt="Airflow" title="Airflow" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/docker.svg" alt="Docker" title="Docker" width="42" height="42">
 
-Both are in development; the diagrams represent target designs, not deployed systems.
+<sub>Both research directions are in development. All diagrams are conceptual illustrations.</sub>
 
-## Portfolio telemetry
+<img src="assets/rose-v3/divider.svg" alt="" width="760">
 
-**6** selected repositories · **3** acknowledged forks · **2** research directions
+<div align="center">
 
-<sub>Curated portfolio inventory, not account-wide activity statistics.</sub>
+<strong>✦ Curiosity in every detail. Engineering in every decision. ✦</strong>
 
----
+<sub>Designed with code · 6 selected projects · 2 research directions</sub>
 
-<p align="center"><strong>✦ Curiosity in every detail. Engineering in every decision. ✦</strong></p>
-
-<p align="center"><sub>Original animated SVGs · transparent graphics · locally hosted technology logos</sub></p>
+</div>
