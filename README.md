@@ -1,13 +1,13 @@
 <div align="center">
 
 <h1><img src="assets/rose-v3/name-rose.svg" alt="AYA ELRHORBA" width="600"></h1>
-<p><img src="assets/rose-v3/type-subtitle.svg" alt="AI &amp; Data Engineering  ·  ROSE ATLAS" width="459" height="27"></p>
+<p><img src="assets/rose-v3/type-subtitle.svg" alt="AI &amp; Data Engineer" width="239" height="27"></p>
 
 <img src="assets/rose-v3/hero-refined.svg" alt="Animated rose and lavender intelligence network" width="760">
 
 <p><img src="assets/rose-v3/type-tagline.svg" alt="Engineering data. Orchestrating intelligence." width="634" height="32"></p>
 
-<a href="#selected-work">Selected work</a> &nbsp; · &nbsp; <a href="#engineering-toolkit">Toolkit</a> &nbsp; · &nbsp; <a href="#research-frontier">Research</a> &nbsp; · &nbsp; <a href="https://github.com/AYAELRHORBA?tab=repositories">Repositories</a>
+<a href="#selected-work">Selected work</a> &nbsp; · &nbsp; <a href="#engineering-toolkit">Toolkit</a> &nbsp; · &nbsp; <a href="https://github.com/AYAELRHORBA?tab=repositories">Repositories</a>
 
 </div>
 
@@ -108,34 +108,12 @@ Simulated industrial IoT monitoring and defensive anomaly classification with ma
 
 **Analytics & applications** &nbsp; · &nbsp; pandas, NumPy, Power BI, Streamlit, Dash
 
-<a name="research-frontier"></a>
-
-<h2><img src="assets/rose-v3/type-research-frontier.svg" alt="Research frontier" width="387" height="43"></h2>
-
-<h3><img src="assets/rose-v3/type-project-agentic-ai-workflow-orchestration.svg" alt="Agentic AI Workflow Orchestration" width="565" height="35"></h3>
-
-Exploring LangGraph, MCP, RAG, human approval and auditability.
-
-<img src="assets/rose-v3/agentic.svg" alt="Target workflow: plan, retrieve, approve, act" width="760">
-
-<img src="assets/rose-v2/stack/langgraph.svg" alt="LangGraph" title="LangGraph" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/mcp.svg" alt="MCP" title="MCP" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/fastapi.svg" alt="FastAPI" title="FastAPI" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="42" height="42">
-
-<h3><img src="assets/rose-v3/type-project-cloud-lakehouse-data-quality.svg" alt="Cloud Lakehouse &amp; Data Quality" width="515" height="35"></h3>
-
-Exploring AWS S3, PySpark, Airflow and quality gates across Bronze, Silver and Gold layers.
-
-<img src="assets/rose-v3/lakehouse.svg" alt="Target lakehouse architecture" width="760">
-
-<img src="assets/rose-v2/stack/aws-s3.svg" alt="AWS S3" title="AWS S3" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/pyspark.svg" alt="PySpark" title="PySpark" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/airflow.svg" alt="Airflow" title="Airflow" width="42" height="42"> &nbsp; <img src="assets/rose-v2/stack/docker.svg" alt="Docker" title="Docker" width="42" height="42">
-
-<sub>Both research directions are in development. All diagrams are conceptual illustrations.</sub>
-
 <img src="assets/rose-v3/divider.svg" alt="" width="760">
 
 <div align="center">
 
 <strong>✦ Curiosity in every detail. Engineering in every decision. ✦</strong>
 
-<sub>Designed with code · 6 selected projects · 2 research directions</sub>
+<sub>Designed with code · 6 selected projects</sub>
 
 </div>
